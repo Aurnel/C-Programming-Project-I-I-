@@ -1,0 +1,100 @@
+1,Liam,James,Smith,9,A,Computer Science,123 Maple St NY,456 Oak Ave NY,555-0101
+2,Olivia,Grace,Johnson,10,B,Engineering,789 Pine Rd CA,789 Pine Rd CA,555-0102
+3,Noah,William,Brown,11,A,Mathematics,321 Elm St TX,654 Cedar Ln TX,555-0103
+4,Emma,Rose,Williams,12,C,Physics,555 Birch Blvd FL,555 Birch Blvd FL,555-0104
+5,Oliver,Alexander,Jones,9,B,Biology,888 Spruce Ct WA,222 Aspen Dr WA,555-0105
+6,Ava,Elizabeth,Garcia,10,A,Chemistry,444 Willow Way OR,444 Willow Way AND,555-0106
+7,Elijah,Daniel,Miller,11,B,Literature,999 Poplar Dr NV,111 Cherry St NV,555-0107
+8,Charlotte,Marie,Davis,12,A,History,777 Walnut Ln AZ,777 Walnut Ln AZ,555-0108
+9,William,Henry,Rodriguez,9,C,Philosophy,222 Ash Ave NM,333 Beech St NM,555-0109
+10,Sophia,Anne,Martinez,10,B,Psychology,666 Olive St UT,666 Olive St UT,555-0110
+11,James,Michael,Hernandez,11,A,Economics,101 Main St CO,202 Second St CO,555-0111
+12,Amelia,Jane,Lopez,12,B,Sociology,303 Third St WY,303 Third St WY,555-0112
+13,Benjamin,David,Gonzalez,9,A,Political Science,404 Fourth St MT,505 Fifth St MT,555-0113
+14,Isabella,Faith,Wilson,10,C,Arts,606 Sixth St ID,606 Sixth St ID,555-0114
+15,Lucas,Joseph,Anderson,11,B,Music,707 Seventh St ND,808 Eighth St ND,555-0115
+16,Mia,Louise,Thomas,12,A,Drama,909 Ninth St SD,909 Ninth St SD,555-0116
+17,Henry,Owen,Taylor,9,B,Geography,121 High St NE,131 Low St NE,555-0117
+18,Evelyn,Nicole,Moore,10,A,Geology,141 North St KS,141 North St KS,555-0118
+19,Alexander,Luke,Jackson,11,C,Statistics,151 South St OK,161 East St OK,555-0119
+20,Harper,Lynn,Martin,12,B,Architecture,171 West St AR,171 West St AR,555-0120
+21,Mason,Christopher,Lee,9,A,Computer Science,181 Lake Dr MS,191 River Dr MS,555-0121
+22,Luna,Sofia,Perez,10,A,Engineering,202 Mountain Ave AL,202 Mountain Ave AL,555-0122
+23,Michael,Anthony,Thompson,11,B,Mathematics,212 Valley Rd GA,222 Hill Rd GA,555-0123
+24,Ella,Victoria,White,12,C,Physics,232 Forest Ln SC,232 Forest Ln SC,555-0124
+25,Ethan,Andrew,Harris,9,B,Biology,242 Garden St NC,252 Park St NC,555-0125
+26,Gianna,Bella,Sanchez,10,A,Chemistry,262 Ocean Blvd VA,262 Ocean Blvd VA,555-0126
+27,Daniel,Paul,Clark,11,C,Literature,272 Bay Dr MD,282 Port Dr MD,555-0127
+28,Aria,Skye,Ramirez,12,B,History,292 Sky Ave DE,292 Sky Ave DE,555-0128
+29,Jacob,Edward,Lewis,9,A,Philosophy,303 Sun Rd PA,313 Moon Rd PA,555-0129
+30,Nova,Dawn,Robinson,10,C,Psychology,323 Star Way NJ,323 Star Way NJ,555-0130
+31,Logan,Ryan,Walker,11,B,Economics,333 Cloud Ln NY,343 Rain Ln NY,555-0131
+32,Mila,Eve,Young,12,A,Sociology,353 Snow Ct CT,353 Snow Ct CT,555-0132
+33,Levi,Isaac,Allen,9,B,Political Science,363 Wind St RI,373 Storm St RI,555-0133
+34,Eleanor,Claire,King,10,A,Arts,383 Frost Ave MA,383 Frost Ave MA,555-0134
+35,Sebastian,Felix,Wright,11,C,Music,393 Ice Blvd NH,404 Fire Blvd NH,555-0135
+36,Abigail,Joy,Scott,12,B,Drama,414 Heat Rd VT,414 Heat Rd VT,555-0136
+37,Jack,Miles,Torres,9,A,Geography,424 Cold Ln ME,434 Warm Ln ME,555-0137
+38,Eliana,Pearl,Nguyen,10,C,Geology,444 Silk St OH,444 Silk St OH,555-0138
+39,Aiden,Xavier,Hill,11,B,Statistics,454 Wool St IN,464 Cotton St IN,555-0139
+40,Hazel,Hope,Flores,12,A,Architecture,474 Velvet Ln MI,474 Velvet Ln MI,555-0140
+41,Owen,Silas,Green,9,B,Computer Science,484 Satin Way IL,494 Lace Way IL,555-0141
+42,Willow,Sage,Adams,10,A,Engineering,505 Denim Dr WI,505 Denim Dr WI,555-0142
+43,Samuel,Jude,Nelson,11,C,Mathematics,515 Corduroy Rd MN,525 Tweed Rd MN,555-0143
+44,Ivy,Jade,Baker,12,B,Physics,535 Leather St IA,535 Leather St IA,555-0144
+45,Matthew,Mark,Hall,9,A,Biology,545 Suede Ave MO,555 Linen Ave MO,555-0145
+46,Scarlett,Ruby,Rivera,10,C,Chemistry,565 Gold Blvd ND,565 Gold Blvd ND,555-0146
+47,Leo,Leon,Campbell,11,B,Literature,575 Silver Ln SD,585 Bronze Ln SD,555-0147
+48,Emily,Sarah,Mitchell,12,A,History,595 Copper Way NE,595 Copper Way NE,555-0148
+49,David,John,Carter,9,B,Philosophy,606 Iron St MT,616 Steel St MT,555-0149
+50,Zoe,Zelda,Roberts,10,A,Psychology,626 Glass Ave WY,626 Glass Ave WY,555-0150
+51,Wyatt,Caleb,Gomez,11,C,Economics,636 Stone Rd CO,646 Brick Rd CO,555-0151
+52,Stella,Luna,Phillips,12,B,Sociology,656 Clay Ln UT,656 Clay Ln UT,555-0152
+53,Carter,Blaine,Evans,9,A,Political Science,666 Mud St NV,677 Sand St NV,555-0153
+54,Victoria,Vera,Turner,10,C,Arts,687 Dust Way AZ,687 Dust Way AZ,555-0154
+55,Julian,Gael,Diaz,11,B,Music,697 Smoke Dr NM,707 Fog Dr NM,555-0155
+56,Maya,Nora,Parker,12,A,Drama,717 Mist Ave TX,717 Mist Ave TX,555-0156
+57,Christopher,Topher,Cruz,9,B,Geography,727 Dew Blvd OK,737 Frost Blvd OK,555-0157
+58,Lilly,Rose,Edwards,10,A,Geology,747 Rain Ln LA,747 Rain Ln LA,555-0158
+59,Anthony,Tony,Collins,11,C,Statistics,757 Snow Way MS,767 Hail Way MS,555-0159
+60,Elena,Lana,Reyes,12,B,Architecture,777 Storm St AL,777 Storm St AL,555-0160
+61,Isaac,Zac,Stewart,9,A,Computer Science,787 Wind Rd GA,797 Gale Rd GA,555-0161
+62,Violet,Iris,Morris,10,C,Engineering,808 Breeze Ln FL,808 Breeze Ln FL,555-0162
+63,Dylan,Pickle,Morales,11,B,Mathematics,818 Light Ave SC,828 Dark Ave SC,555-0163
+64,Aurora,Dawn,Murphy,12,A,Physics,838 Day St NC,838 Day St NC,555-0164
+65,Grayson,Grey,Cook,9,B,Biology,848 Night Rd TN,858 Dusk Rd TN,555-0165
+66,Brooklyn,Lynn,Rogers,10,A,Chemistry,868 Dawn Way KY,868 Dawn Way KY,555-0166
+67,Joshua,Josh,Gutierrez,11,C,Literature,878 Noon Blvd OH,888 Eve Blvd OH,555-0167
+68,Bella,Isabel,Ortiz,12,B,History,898 Midnight Ln WV,898 Midnight Ln WV,555-0168
+69,Andrew,Andy,Morgan,9,A,Philosophy,909 Summer St PA,919 Winter St PA,555-0169
+70,Claire,Anabel,Cooper,10,C,Psychology,929 Spring Ave MD,929 Spring Ave MD,555-0170
+71,Mateo,Teo,Peterson,11,B,Economics,939 Autumn Rd NJ,949 Fall Rd NJ,555-0171
+72,Skylar,Sky,Gray,12,A,Sociology,959 Harvest Ln NY,959 Harvest Ln NY,555-0172
+73,Gabriel,Gabe,Reed,9,B,Political Science,969 Leaf St CT,979 Branch St CT,555-0173
+74,Paige,Faith,Cook,10,A,Arts,989 Root Way RI,989 Root Way RI,555-0174
+75,Ryan,Ray,Kelly,11,C,Music,101 Bloom Dr MA,111 Petal Dr MA,555-0175
+76,Sadie,Sue,Sanders,12,B,Drama,121 Stem Ave VT,121 Stem Ave VT,555-0176
+77,Nathan,Nate,Price,9,A,Geography,131 Seed Blvd NH,141 Fruit Blvd NH,555-0177
+78,Ruby,Jewel,Bennett,10,C,Geology,151 Nut Ln ME,151 Nut Ln ME,555-0178
+79,Aaron,Ron,Wood,11,B,Statistics,161 Forest Rd PA,171 Jungle Rd PA,555-0179
+80,Alice,Wonder,Barnes,12,A,Architecture,181 Desert St NM,181 Desert St NM,555-0180
+81,Adrian,Ian,Ross,9,B,Computer Science,191 Plain Ave TX,201 Prairie Ave TX,555-0181
+82,Cora,Coral,Henderson,10,A,Engineering,211 Meadow Ln KS,211 Meadow Ln KS,555-0182
+83,Christian,Chris,Coleman,11,C,Mathematics,221 Field St MO,231 Farm St MO,555-0183
+84,Eva,Eve,Jenkins,12,B,Physics,241 Barn Way IL,241 Barn Way IL,555-0184
+85,Colton,Colt,Perry,9,A,Biology,251 Stable Dr IN,261 Ranch Dr IN,555-0185
+86,Madeline,Maddy,Powell,10,C,Chemistry,271 Pond Rd OH,271 Pond Rd OH,555-0186
+87,Dominic,Dom,Long,11,B,Literature,281 Lake St MI,291 Stream St MI,555-0187
+88,Piper,Pepper,Patterson,12,A,History,301 Creek Ave WI,301 Creek Ave WI,555-0188
+89,Jaxon,Jax,Hughes,9,B,Philosophy,311 River Blvd MN,321 Waterfall Blvd MN,555-0189
+90,Serenity,Hope,Flores,10,A,Psychology,331 Shore Ln IA,331 Shore Ln IA,555-0190
+91,Adam,Abe,Washington,11,C,Economics,341 Coast Way OR,351 Beach Way OR,555-0191
+92,Lydia,Liddy,Butler,12,B,Sociology,361 Sand Dr WA,361 Sand Dr WA,555-0192
+93,Ian,Ivan,Simmons,9,A,Political Science,371 Shell Rd ID,381 Pearl Rd ID,555-0193
+94,Laila,Lily,Foster,10,C,Arts,391 Coral Ln CA,391 Coral Ln CA,555-0194
+95,Elias,Eli,Gonzales,11,B,Music,401 Tide St NV,411 Wave St NV,555-0195
+96,Athena,Thea,Bryant,12,A,Drama,421 Surf Ave AZ,421 Surf Ave AZ,555-0196
+97,Cooper,Coop,Alexander,9,B,Geography,431 Port Blvd UT,441 Dock Blvd UT,555-0197
+98,Brielle,Brie,Russell,10,A,Geology,451 Ship Ln CO,451 Ship Ln CO,555-0198
+99,Miles,Milo,Griffin,11,C,Statistics,461 Anchor Way WY,471 Sail Way WY,555-0199
+100,Adeline,Addie,Diaz,12,B,Architecture,481 Island Dr HI,481 Island Dr HI,555-0200
